@@ -1,0 +1,47 @@
+{
+  "name": "openclaw-auto-builder",
+  "version": "1.0.0",
+  "description": "OpenClaw 自动化构建插件 - 让 AI Agent 直接操作 Cocos Creator",
+  "author": "OpenClaw",
+  "main": "./dist/main.js",
+  "type": "module",
+  "contributions": {
+    "menu": [
+      {
+        "path": "OpenClaw",
+        "label": "启动自动化服务",
+        "message": "start-server"
+      },
+      {
+        "path": "OpenClaw",
+        "label": "停止自动化服务",
+        "message": "stop-server"
+      },
+      {
+        "path": "OpenClaw",
+        "label": "执行施工任务",
+        "message": "execute-task"
+      }
+    ],
+    "messages": {
+      "start-server": {
+        "methods": ["startServer"]
+      },
+      "stop-server": {
+        "methods": ["stopServer"]
+      },
+      "execute-task": {
+        "methods": ["executeTask"]
+      }
+    }
+  },
+  "editor": ">=3.0.0",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

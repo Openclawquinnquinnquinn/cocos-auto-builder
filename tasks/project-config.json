@@ -1,0 +1,15 @@
+{
+  "name": "项目基础配置",
+  "description": "设置屏幕适配和层级",
+  "tasks": [
+    {
+      "action": "set_project_config",
+      "params": {
+        "designWidth": 1080,
+        "designHeight": 1920,
+        "fitWidth": true,
+        "fitHeight": false
+      }
+    }
+  ]
+}

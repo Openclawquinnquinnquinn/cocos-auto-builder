@@ -1,0 +1,19 @@
+{
+  "name": "星图连线预制体",
+  "description": "创建 MapLine 预制体",
+  "tasks": [
+    {
+      "action": "create_node",
+      "params": {
+        "name": "MapLine",
+        "components": ["cc.Sprite"],
+        "size": { "width": 200, "height": 8 },
+        "properties": {
+          "cc.Sprite": {
+            "type": 2
+          }
+        }
+      }
+    }
+  ]
+}

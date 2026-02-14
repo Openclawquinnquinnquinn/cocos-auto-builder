@@ -1,0 +1,28 @@
+{
+  "name": "星图关卡节点预制体",
+  "description": "创建 LevelNode 预制体",
+  "tasks": [
+    {
+      "action": "create_node",
+      "params": {
+        "name": "LevelNode",
+        "components": ["cc.Sprite", "cc.Button"],
+        "size": { "width": 80, "height": 80 },
+        "children": [
+          {
+            "name": "Label",
+            "components": ["cc.Label"],
+            "position": { "x": 0, "y": 0 },
+            "properties": {
+              "cc.Label": {
+                "fontSize": 32,
+                "string": "1",
+                "horizontalAlign": "center"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

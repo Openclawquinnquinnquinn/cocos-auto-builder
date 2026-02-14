@@ -1,0 +1,95 @@
+{
+  "name": "PuzzleHUD 施工任务",
+  "description": "创建通用 UI 界面预制体，包含返回按钮、重置按钮、标题、胜利弹窗",
+  "tasks": [
+    {
+      "action": "create_node",
+      "params": {
+        "name": "PuzzleHUD",
+        "components": ["cc.Widget"],
+        "properties": {
+          "cc.Widget": {
+            "top": 0,
+            "bottom": 0,
+            "left": 0,
+            "right": 0
+          }
+        },
+        "children": [
+          {
+            "name": "TopBar",
+            "components": ["cc.Widget"],
+            "properties": {
+              "cc.Widget": {
+                "top": 0,
+                "left": 0,
+                "right": 0
+              }
+            },
+            "children": [
+              {
+                "name": "Btn_Back",
+                "components": ["cc.Button", "cc.Sprite"],
+                "properties": {
+                  "cc.Widget": { "left": 20, "top": 20 }
+                }
+              },
+              {
+                "name": "Btn_Reset",
+                "components": ["cc.Button", "cc.Sprite"],
+                "properties": {
+                  "cc.Widget": { "right": 20, "top": 20 }
+                }
+              },
+              {
+                "name": "Label_Title",
+                "components": ["cc.Label"],
+                "properties": {
+                  "cc.Widget": { "top": 40 }
+                }
+              }
+            ]
+          },
+          {
+            "name": "CompletePanel",
+            "components": ["cc.Sprite"],
+            "children": [
+              {
+                "name": "Background",
+                "components": ["cc.Sprite"],
+                "properties": {
+                  "cc.Sprite": { "color": [0, 0, 0, 180] }
+                }
+              },
+              {
+                "name": "Stars",
+                "components": [],
+                "children": [
+                  { "name": "Star1", "components": ["cc.Sprite"] },
+                  { "name": "Star2", "components": ["cc.Sprite"] },
+                  { "name": "Star3", "components": ["cc.Sprite"] }
+                ]
+              },
+              {
+                "name": "Label_Time",
+                "components": ["cc.Label"]
+              },
+              {
+                "name": "Btn_Next",
+                "components": ["cc.Button", "cc.Sprite"]
+              },
+              {
+                "name": "Btn_Retry",
+                "components": ["cc.Button", "cc.Sprite"]
+              },
+              {
+                "name": "Btn_Map",
+                "components": ["cc.Button", "cc.Sprite"]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

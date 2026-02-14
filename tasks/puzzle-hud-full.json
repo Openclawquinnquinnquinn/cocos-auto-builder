@@ -1,0 +1,112 @@
+{
+  "name": "PuzzleHUD 完整施工任务",
+  "description": "根据 MANUAL_TASKS.md 创建完整的 PuzzleHUD 预制体，包含所有空间位置配置",
+  "tasks": [
+    {
+      "action": "build_from_json",
+      "params": {
+        "nodes": [
+          {
+            "name": "PuzzleHUD",
+            "components": ["cc.Widget"],
+            "widget": { "top": 0, "bottom": 0, "left": 0, "right": 0 },
+            "children": [
+              {
+                "name": "TopBar",
+                "components": ["cc.Widget", "cc.Sprite"],
+                "widget": { "top": 0, "left": 0, "right": 0 },
+                "size": { "width": 1080, "height": 150 },
+                "children": [
+                  {
+                    "name": "Btn_Back",
+                    "components": ["cc.Button", "cc.Sprite"],
+                    "position": { "x": 40, "y": -60 },
+                    "size": { "width": 80, "height": 80 }
+                  },
+                  {
+                    "name": "Btn_Reset",
+                    "components": ["cc.Button", "cc.Sprite"],
+                    "position": { "x": -40, "y": -60 },
+                    "size": { "width": 80, "height": 80 }
+                  },
+                  {
+                    "name": "Label_Title",
+                    "components": ["cc.Label"],
+                    "position": { "x": 0, "y": -70 },
+                    "properties": {
+                      "cc.Label": {
+                        "fontSize": 45,
+                        "string": "关卡标题"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "CompletePanel",
+                "components": ["cc.Sprite"],
+                "widget": { "top": 0, "bottom": 0, "left": 0, "right": 0 },
+                "color": [0, 0, 0, 0],
+                "children": [
+                  {
+                    "name": "Background",
+                    "components": ["cc.Sprite"],
+                    "widget": { "top": 0, "bottom": 0, "left": 0, "right": 0 },
+                    "color": [0, 0, 0, 150],
+                    "opacity": 150
+                  },
+                  {
+                    "name": "Content",
+                    "components": ["cc.Sprite"],
+                    "position": { "x": 0, "y": 0 },
+                    "size": { "width": 600, "height": 800 },
+                    "children": [
+                      {
+                        "name": "Stars",
+                        "position": { "x": 0, "y": 200 },
+                        "children": [
+                          { "name": "Star1", "components": ["cc.Sprite"], "position": { "x": -150, "y": 0 }, "size": { "width": 60, "height": 60 } },
+                          { "name": "Star2", "components": ["cc.Sprite"], "position": { "x": 0, "y": 0 }, "size": { "width": 60, "height": 60 } },
+                          { "name": "Star3", "components": ["cc.Sprite"], "position": { "x": 150, "y": 0 }, "size": { "width": 60, "height": 60 } }
+                        ]
+                      },
+                      {
+                        "name": "Label_Time",
+                        "components": ["cc.Label"],
+                        "position": { "x": 0, "y": 50 },
+                        "properties": {
+                          "cc.Label": {
+                            "fontSize": 36,
+                            "string": "用时: 00:00"
+                          }
+                        }
+                      },
+                      {
+                        "name": "Btn_Retry",
+                        "components": ["cc.Button", "cc.Sprite"],
+                        "position": { "x": -150, "y": -200 },
+                        "size": { "width": 120, "height": 60 }
+                      },
+                      {
+                        "name": "Btn_Next",
+                        "components": ["cc.Button", "cc.Sprite"],
+                        "position": { "x": 0, "y": -200 },
+                        "size": { "width": 120, "height": 60 }
+                      },
+                      {
+                        "name": "Btn_Map",
+                        "components": ["cc.Button", "cc.Sprite"],
+                        "position": { "x": 150, "y": -200 },
+                        "size": { "width": 120, "height": 60 }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
